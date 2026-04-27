@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="CyberHub - Портфоліо та блог фахівця з кібербезпеки">
+    <title>CyberHub | Головна</title>
+    
+    <!-- ПОДКЛЮЧЕНИЕ КРАСИВЫХ ШРИФТОВ (Решает проблему "дешевого шрифта") -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+    
+    <!-- Подключение вашего CSS -->
+    <link rel="stylesheet" href="css/style.css"> 
+
+    <!-- Подключение FontAwesome для иконок -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body class="theme-dark">
+
+    <!-- Шапка сайту -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <!-- Логотип (використовуємо іконку FontAwesome) -->
+            <a href="index.html" class="logo">
+                <i class="fa-solid fa-shield-halved"></i>
+                <span class="logo-text">CyberHub</span>
+            </a>
+
+            <!-- Головне меню навігації -->
+            <nav class="main-nav">
+                <ul>
+                    <li><a href="#home" class="active" aria-current="page">Головна</a></li>
+                    <li><a href="#blog">Блог</a></li>
+                    <li><a href="#article">Стаття</a></li>
+                    <li><a href="#contact">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Основний контент сторінки -->
+    <main>
+        
+        <!-- Головний екран (Hero Section) -->
+        <section id="home" class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <p class="hero-subtitle">Системна інженерія & Кібербезпека</p>
+                <h1 id="hero-title">Безпека — це не продукт, <br> це постійний процес.</h1>
+                <p class="hero-description">
+                    Привіт. Я спеціаліст з інформаційної безпеки. Займаюсь етичним хакінгом (Penetration Testing), 
+                    аудитом безпеки вебзастосунків та Threat Intelligence.
+                </p>
+                <div class="hero-actions">
+                    <a href="#projects" class="btn btn-primary">Мої дослідження</a>
+                    <a href="#contact" class="btn btn-secondary">Зашифрований зв'язок (PGP)</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секція останніх досліджень / проєктів -->
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Останні вразливості та звіти</h2>
+                
+                <div class="projects-grid">
+                    <!-- Картка проєкту 1 -->
+                    <article class="project-card">
+                        <header>
+                            <span class="badge">Web Security</span>
+                            <time datetime="2026-04-15">15 квітня 2026</time>
+                        </header>
+                        <h3>Обхід сучасних WAF через HTTP Request Smuggling</h3>
+                        <p>Детальний аналіз техніки розсинхронізації HTTP-запитів, яка дозволяє обходити Web Application Firewalls.</p>
+                        <a href="#article" class="read-more">Читати звіт &rarr;</a>
+                    </article>
+
+                    <!-- Картка проєкту 2 -->
+                    <article class="project-card">
+                        <header>
+                            <span class="badge">Reverse Engineering</span>
+                            <time datetime="2026-03-28">28 березня 2026</time>
+                        </header>
+                        <h3>Аналіз шкідливого ПЗ (Malware) під Linux</h3>
+                        <p>Розбір нового сімейства руткітів, що використовують eBPF для приховування процесів у системі.</p>
+                        <a href="#article" class="read-more">Читати звіт &rarr;</a>
+                    </article>
+
+                    <!-- Картка проєкту 3 -->
+                    <article class="project-card">
+                        <header>
+                            <span class="badge">OSINT</span>
+                            <time datetime="2026-03-10">10 березня 2026</time>
+                        </header>
+                        <h3>Розвідка на основі відкритих джерел</h3>
+                        <p>Методологія збору цифрових слідів для виявлення вразливих активів компанії в інтернеті.</p>
+                        <a href="#article" class="read-more">Читати звіт &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секція "Блог" -->
+        <section id="blog" class="projects hero" style="background-color: var(--bg-color);">
+            <div class="container">
+                <p class="hero-subtitle">Threat Intelligence</p>
+                <h2 style="color: #ffffff; font-size: 2rem; margin-bottom: 20px;">Блог та Статті</h2>
+                <p class="hero-description" style="margin-bottom: 40px;">Технічні розбори вразливостей, CTF райтапи та дослідження інфраструктури.</p>
+                
+                <div class="projects-grid">
+                    <article class="project-card">
+                        <header>
+                            <span class="badge">Write-up</span>
+                            <time datetime="2026-04-20">20 квітня 2026</time>
+                        </header>
+                        <h3>Проходження машини "HackTheBox: Enterprise"</h3>
+                        <p>Покроковий гайд отримання root-прав через вразливість у застарілому плагіні WordPress.</p>
+                        <a href="#article" class="read-more">Читати далі &rarr;</a>
+                    </article>
+
+                    <article class="project-card">
+                        <header>
+                            <span class="badge">Zero-Day</span>
+                            <time datetime="2026-04-05">05 квітня 2026</time>
+                        </header>
+                        <h3>Аналіз 0-day вразливості в популярному роутері</h3>
+                        <p>Як зловмисники отримують віддалений доступ до домашніх мереж через RCE.</p>
+                        <a href="#article" class="read-more">Читати далі &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секція "Стаття" -->
+        <section id="article" style="padding: 80px 0; border-top: 1px solid var(--border-color); background-color: #010409;">
+            <div class="container" style="max-width: 800px;">
+                <!-- Заголовок статті -->
+                <header style="margin-bottom: 40px;">
+                    <span class="badge" style="margin-bottom: 15px; display: inline-block;">Web Security</span>
+                    <h1 style="color: #ffffff; font-size: 2.5rem; line-height: 1.2; margin-bottom: 20px;">Обхід сучасних WAF через HTTP Request Smuggling</h1>
+                    <div style="color: var(--text-muted); font-family: var(--font-mono); font-size: 0.9rem;">
+                        <time datetime="2026-04-15">15 квітня 2026</time> • Автор: admin • Час читання: 10 хв
+                    </div>
+                </header>
+
+                <!-- Тіло статті -->
+                <div class="article-content" style="color: var(--text-main); font-size: 1.1rem; line-height: 1.8;">
+                    <p style="margin-bottom: 20px;">HTTP Request Smuggling (HRS) — це техніка атаки, яка виникає через розбіжності в обробці HTTP-запитів між фронтенд-серверами (наприклад, балансувальниками навантаження або WAF) та бекенд-серверами.</p>
+                    
+                    <h2 style="color: #ffffff; font-size: 1.8rem; margin: 40px 0 20px;">Приклад атаки CL.TE</h2>
+                    <p style="margin-bottom: 20px;">У цьому сценарії фронтенд-сервер використовує заголовок <code>Content-Length</code>, а бекенд — <code>Transfer-Encoding</code>. Зловмисник формує спеціальний запит:</p>
+                    
+                    <!-- Блок з кодом -->
+                    <div style="background-color: var(--bg-surface); border: 1px solid var(--border-color); padding: 20px; border-radius: 8px; margin-bottom: 25px; overflow-x: auto;">
+<pre style="font-family: var(--font-mono); color: var(--accent-color); font-size: 0.9rem; margin: 0;">POST / HTTP/1.1
+Host: vulnerable-website.com
+Content-Length: 13
+Transfer-Encoding: chunked
+
+0
+
+SMUGGLED</pre>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секція "Контакти" -->
+        <section id="contact" class="projects hero" style="border-top: 1px solid var(--border-color); background-color: var(--bg-color);">
+            <div class="container">
+                <h2 style="color: #ffffff; font-size: 2rem; margin-bottom: 40px;">Захищений зв'язок</h2>
+                
+                <div class="projects-grid">
+                    <!-- Форма -->
+                    <article class="project-card">
+                        <h3 style="margin-bottom: 20px;">Надіслати повідомлення</h3>
+                        <form action="#">
+                            <input type="text" placeholder="Ваша тема" style="width: 100%; padding: 12px; margin-bottom: 16px; background-color: #010409; border: 1px solid var(--border-color); color: var(--text-main); border-radius: 6px; font-family: var(--font-mono);">
+                            
+                            <textarea placeholder="Ваше повідомлення..." style="width: 100%; height: 120px; padding: 12px; margin-bottom: 16px; background-color: #010409; border: 1px solid var(--border-color); color: var(--text-main); border-radius: 6px; font-family: var(--font-mono); resize: vertical;"></textarea>
+                            
+                            <button type="submit" class="btn btn-primary" style="width: 100%;">Відправити</button>
+                        </form>
+                    </article>
+
+                    <!-- PGP ключ -->
+                    <article class="project-card">
+                        <h3 style="margin-bottom: 20px;">PGP Public Key</h3>
+                        <p style="margin-bottom: 15px;">Використовуйте цей ключ для шифрування конфіденційних повідомлень.</p>
+                        
+                        <div style="background-color: #010409; padding: 15px; border-radius: 6px; border: 1px solid var(--border-color); overflow-x: auto;">
+<pre style="color: var(--accent-color); font-family: var(--font-mono); font-size: 0.8rem; margin: 0;">
+-----BEGIN PGP PUBLIC KEY BLOCK-----
+
+mQENBF/XYZwBCAD...
+(Fingerprint: 4F2A 9B8C)
+...
+-----END PGP PUBLIC KEY BLOCK-----
+</pre>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Підвал сайту -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026 CyberHub. Усі дані захищені. <br> Працює на Open Source.</p>
+            <div class="footer-links">
+                <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+                <a href="https://twitter.com/" target="_blank" rel="noopener">Twitter</a>
+                <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
